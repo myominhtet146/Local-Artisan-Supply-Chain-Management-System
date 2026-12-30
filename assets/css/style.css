@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #dbe0e6;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .main-card {
+            background-color: #e5e7eb;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+            width: 100%;
+            max-width: 900px;
+            border: none;
+        }
+
+        /* Left Curved Panel */
+        .left-panel {
+            background-color: #3b4cca;
+            border-radius: 25px 0 120px 25px;
+            color: white;
+            padding: 50px 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .serif-heading {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Right Form Panel */
+        .right-panel {
+            padding: 50px;
+        }
+
+        /* Custom Inputs matching Design */
+        .custom-input-group {
+            position: relative;
+            margin-bottom: 22px;
+        }
+
+        .custom-input-group label {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2b2b2b;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .custom-input-group .form-control {
+            border-radius: 30px;
+            padding-left: 20px;
+            padding-right: 45px;
+            height: 50px;
+            border: 1px solid #717171;
+            background-color: transparent;
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+        .custom-input-group .form-control:focus {
+            box-shadow: 0 0 0 0.25rem rgba(59, 76, 202, 0.25);
+            border-color: #3b4cca;
+        }
+
+        .custom-input-group .input-icon {
+            position: absolute;
+            right: 18px;
+            bottom: 13px;
+            font-size: 1.2rem;
+            color: #2b2b2b;
+            pointer-events: none;
+        }
+
+        .custom-input-group .form-control,
+        .custom-input-group .form-select {
+            border-radius: 30px;
+            padding-left: 20px;
+            padding-right: 45px;
+            height: 48px;
+            border: 1px solid #717171;
+            background-color: transparent;
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+        .custom-input-group textarea.form-control {
+            height: auto;
+            border-radius: 20px;
+        }
+
+        .custom-input-group .form-control:focus,
+        .custom-input-group .form-select:focus {
+            box-shadow: 0 0 0 0.25rem rgba(59, 76, 202, 0.25);
+            border-color: #3b4cca;
+        }
+
+        .custom-input-group .input-icon {
+            position: absolute;
+            right: 18px;
+            bottom: 12px;
+            font-size: 1.1rem;
+            color: #2b2b2b;
+            pointer-events: none;
+        }
+
+        /* Role Cards */
+        .role-card {
+            cursor: pointer;
+            border: 2px solid #b0b0b0;
+            border-radius: 20px;
+            transition: all 0.25s ease;
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .role-card:hover, .role-card.selected {
+            border-color: #3b4cca;
+            background-color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(59, 76, 202, 0.15);
+        }
+
+        .btn-custom-blue {
+            background-color: #3b4cca;
+            color: white;
+            border-radius: 12px;
+            padding: 10px 40px;
+            font-weight: 500;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-custom-blue:hover {
+            background-color: #2e3db3;
+            color: white;
+        }
+
+        .btn-outline-custom {
+            border: 1px solid #ffffff;
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 8px 30px;
+        }
+
+        .btn-outline-custom:hover {
+            background-color: #ffffff;
+            color: #3b4cca;
+        }
